@@ -9,9 +9,19 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.4.2",
+    "@react-three/rapier": "^2.2.0",
+    "face-api.js": "^0.22.2",
+    "gsap": "^3.14.1",
+    "lucide-react": "^0.556.0",
     "next": "16.0.8",
+    "postprocessing": "^6.38.0",
+    "rapier": "^1.0.5",
     "react": "19.2.1",
-    "react-dom": "19.2.1"
+    "react-dom": "19.2.1",
+    "three": "^0.181.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
